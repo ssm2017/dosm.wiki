@@ -48,4 +48,4 @@ Donc quand vous utilisez les touches "Démarrer" ou "Eteindre", regardez dans le
 Un simulateur annonce "LOGINS ENABLED" quand il est prêt à recevoir un téléport.
 
 ## Bonnes pratiques
-Il est recommandé de vérifier si une personne est présente sur le simulateur avant de le redémarrer. Pour cela, utiliser la commande "show users" puis regarder le journal afin de voir si quelqu'un est présent. Si c'est le cas, lui envoyer une alerte pour l'informer du redémarrage en lui donnant quelques minutes pour pouvoir se téléporter. (exemple : alert la region va redemarrer dans 30 secondes) (note : OpenSimulator ne prend pas en compte les accents.)
+Il est recommandé de vérifier si une personne est présente sur le simulateur avant de le redémarrer. Pour cela, utiliser la commande "show users" puis regarder le journal afin de voir si quelqu'un est présent. Si c'est le cas, lui envoyer une alerte pour l'informer du redémarrage en lui donnant quelques minutes pour pouvoir se téléporter. (exemple : "alert la region va redemarrer dans 30 secondes") (note : OpenSimulator ne prend pas en compte les accents.)
