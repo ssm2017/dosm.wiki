@@ -46,4 +46,3 @@ Selon le contenu du simulateur, il prend plus ou moins de temps à démarrer et 
 Donc quand vous utilisez les touches "Démarrer" ou "Eteindre", regardez dans le journal pour voir si il est bien arreté ou bien démarré avant d'appuyer de nouveau sur le bouton.
 
 Un simulateur annonce "LOGINS ENABLED" quand il est prêt à recevoir un téléport.
-Donc 
